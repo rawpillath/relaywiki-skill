@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title description">
+  <title id="title">RelayWiki mark</title>
+  <desc id="description">Two connected, open angular forms suggest the exchange of knowledge.</desc>
+  <rect x="4" y="4" width="248" height="248" rx="54" fill="#10161b" stroke="#304147" stroke-width="8"/>
+  <g fill="none" stroke="#77e1c0" stroke-width="19" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 139V81L112 55l46 26v28"/>
+    <path d="M190 117v58l-46 26-46-26v-28"/>
+  </g>
+  <path d="M112 108l32 40" fill="none" stroke="#e3edf0" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="158" cy="109" r="10" fill="#fac18c"/>
+  <circle cx="98" cy="147" r="10" fill="#fac18c"/>
+</svg>
